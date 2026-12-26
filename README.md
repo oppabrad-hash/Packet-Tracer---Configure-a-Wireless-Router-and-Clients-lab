@@ -105,4 +105,12 @@ Your friend, Natsumi, heard that you are studying networking. She asked you to c
 
 ---
 
+---
+
+## Attribution & Disclaimer
+- Lab instructions, topology design, and the original `.pka` activity template are the property of **Cisco Systems, Inc. / Cisco Networking Academy**.
+- This repository documents my completed student work, configuration steps, and verification screenshots for educational/portfolio purposes only.
+- This is not an official Cisco publication and is not affiliated with or endorsed by Cisco.
+
 *© 2017 - 2022 Cisco and/or its affiliates. All rights reserved. Cisco Public*
+
