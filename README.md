@@ -2,7 +2,7 @@
 
 Completed an introductory Cisco Packet Tracer lab: configuring a home wireless router, coaxial/Ethernet connections, DHCP, WPA2-Personal Wi-Fi security, IP addressing, and verifying wired/wireless client connectivity.
 
-> **Packet Tracer File:** [`Configure a Wireless Router and Clients`](./Configure%20a%20Wireless%20Router%20and%20Clients.pkt) 
+> **Packet Tracer File:** [`Configure a Wireless Router and Clients.pka`](./Configure%20a%20Wireless%20Router%20and%20Clients.pka)
 ---
 
 ## Objectives
